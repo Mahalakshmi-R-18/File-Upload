@@ -1,0 +1,16 @@
+Date,Product,Product_Category,Revenue,Cost,Quantity
+2024-01-01,Laptop A,Electronics,120000,90000,5
+2024-01-02,Mobile X,Electronics,80000,60000,10
+2024-01-03,Office Chair,Furniture,30000,18000,6
+2024-01-04,Desk,Furniture,45000,30000,4
+2024-01-05,Headphones,Electronics,25000,15000,8
+2024-01-06,Notebook,Stationery,10000,6000,20
+2024-01-07,Pen Pack,Stationery,5000,2000,50
+2024-01-08,Monitor,Electronics,70000,50000,3
+2024-01-09,Bookshelf,Furniture,40000,28000,2
+2024-01-10,Printer,Electronics,65000,48000,2
+2024-01-11,Laptop B,Electronics,130000,95000,4
+2024-01-12,Desk Lamp,Furniture,15000,9000,7
+2024-01-13,Marker Set,Stationery,8000,5000,15
+2024-01-14,Tablet Z,Electronics,90000,70000,3
+2024-01-15,File Folder,Stationery,6000,3500,25
